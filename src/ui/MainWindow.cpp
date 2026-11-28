@@ -74,7 +74,7 @@ MainWindow::MainWindow() {
 
     auto cargoHorizontalLayout = new QHBoxLayout(cargoTab);
     cargoHorizontalLayout->setSpacing(0);
-    cargoHorizontalLayout->setContentsMargins(QMargins());
+    cargoHorizontalLayout->setContentsMargins({});
 
     auto cargoVerticalLayout = new QVBoxLayout();
     cargoVerticalLayout->setSpacing(0);
@@ -120,7 +120,7 @@ MainWindow::MainWindow() {
     auto issuesTab = new QWidget();
     auto issueHorizontalLayout = new QHBoxLayout(issuesTab);
     issueHorizontalLayout->setSpacing(0);
-    issueHorizontalLayout->setContentsMargins(QMargins());
+    issueHorizontalLayout->setContentsMargins({});
 
     auto issueVerticalLayout = new QVBoxLayout();
     issueVerticalLayout->setSpacing(0);
