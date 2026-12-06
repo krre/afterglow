@@ -146,7 +146,7 @@ void TextEditor::toggleSingleLineComment() {
         }
     }
 
-    QVector<int> commentPositions(endRow - startRow + 1, -1);
+    QList<int> commentPositions(endRow - startRow + 1, -1);
 
     // Find commented lines and set add or remove comment mode.
     for (int row = startRow, i = 0; row <= endRow; row++, ++i) {

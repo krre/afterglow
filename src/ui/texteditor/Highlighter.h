@@ -37,7 +37,7 @@ private:
     QString m_langExt;
 
     SyntaxHighlightManager* m_syntaxHighlightManager = nullptr;
-    QVector<HighlightingRule> m_highlightingRules;
+    QList<HighlightingRule> m_highlightingRules;
 
     QRegularExpression m_commentStartExpression;
     QRegularExpression m_commentEndExpression;

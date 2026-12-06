@@ -26,7 +26,7 @@ void SourceTabWidget::saveAll() {
 }
 
 void SourceTabWidget::closeFile(const QString& filePath) {
-    QVector<int> indices;
+    QList<int> indices;
 
     for (int i = 0; i < count(); ++i) {
         if (static_cast<TextEditor*>(widget(i))->filePath().contains(filePath)) {

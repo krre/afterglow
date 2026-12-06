@@ -631,7 +631,7 @@ void MainWindow::createDocActions() {
         QString arg;
     };
 
-    const QVector<ActionPropeprty> props = {
+    const QList<ActionPropeprty> props = {
         { tr("Rust Documentation"), "--" },
         { tr("The Rust Standard Library"), "--std" },
         { tr("The Book"), "--book" },
