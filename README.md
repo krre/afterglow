@@ -2,7 +2,7 @@
 IDE for Rust language.
 
 ## Dependencies
-- Qt 6.11.0
+- Qt 6.12.1
 
 ## Status
 Early stage of development.
